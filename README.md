@@ -57,3 +57,10 @@ Example Request:
 - Better protein accuracy
 - ECS deployment
 - Mobile responsive UI
+
+
+## Webapp Screenshot
+AWS_Bedrock 
+<img width="1269" height="771" alt="AWS_bedrock" src="https://github.com/user-attachments/assets/9df8ef0c-c66d-4214-81a5-454dc96d65c0" />
+
+
